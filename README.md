@@ -1,3 +1,5 @@
+![Remote mode. A terminal sends a preview to a phone, drawn with text characters.](docs/assets/remote-mode-banner.png)
+
 # Remote mode
 
 Open files and live app previews from another device while Codex or Claude Code runs on your host. Remote mode delivers results in chat, in a downloadable file gallery, or through an HTTPS link.
@@ -39,3 +41,7 @@ Run the hook and gallery tests with `node --test`.
 ## License
 
 [MIT](LICENSE)
+
+<p align="right">
+  <a href="https://github.com/z-k-i"><img src="docs/assets/z-k-i.png" alt="z-k-i" width="96"></a>
+</p>
