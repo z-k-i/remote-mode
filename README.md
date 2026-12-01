@@ -1,7 +1,5 @@
 ![Remote mode. A terminal sends a preview to a phone, drawn with text characters.](docs/assets/remote-mode-banner.png)
 
-# Remote mode
-
 Open files and live app previews from another device while Codex or Claude Code runs on your host. Remote mode delivers results in chat, in a downloadable file gallery, or through an HTTPS link.
 
 - **“Show me the result.”** Images, Markdown, and short JSON can appear directly in chat.
