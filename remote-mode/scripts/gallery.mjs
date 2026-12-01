@@ -55,7 +55,7 @@ function card(file, i) {
 
 function galleryPage(files) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark"><title>Files</title><style>
+<meta name="color-scheme" content="light dark"><title>Remote mode files</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f9f9f6;color:#202321;font:16px/1.5 Inter,system-ui,sans-serif}
 main{max-width:46rem;margin:auto;padding:1.25rem}h1{margin:.5rem 0;font-size:2rem;letter-spacing:-.04em}
 article{padding:1.25rem 0 1.5rem;border-top:1px solid #aeb1a9}h2{font-size:1.15rem;margin:0;overflow-wrap:anywhere}
@@ -64,7 +64,7 @@ audio{width:100%}pre{background:#eceee8;border-radius:.4rem;padding:1rem;white-s
 .actions{display:flex;flex-wrap:wrap;gap:.65rem}.actions a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid currentColor;border-radius:.4rem;color:inherit;text-decoration:none;font-weight:600}
 a:focus-visible{outline:3px solid #3580c4;outline-offset:2px}
 @media(prefers-color-scheme:dark){body{background:#151815;color:#f6f7f2}p{color:#bdc3b8}pre{background:#292e28}article{border-color:#50554e}}
-</style></head><body><main><h1>Files</h1>${files.map(card).join('')}</main></body></html>`;
+</style></head><body><main><h1>Remote mode files</h1>${files.map(card).join('')}</main></body></html>`;
 }
 
 function rangeFor(header, size) {

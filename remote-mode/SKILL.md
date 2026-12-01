@@ -20,7 +20,7 @@ Activate on a positive Remote mode hook signal, an explicit request, or the user
 
 Use these steps when delivery requires creating a new off-network web link.
 
-1. Follow any hosting choice the user made for this request. Otherwise, check available user memory, the active chat, and the optional `hosting-default.md` beside this skill. Use a confirmed standing default immediately, without asking. A standing instruction such as "always use Cloudflare for phone previews" counts as confirmation.
+1. Follow any hosting choice the user made for this request. Otherwise, check available user memory, the active chat, and the optional `hosting-default.md` beside this skill. Use a confirmed standing default immediately, without asking. A standing instruction such as “always use Cloudflare for Remote mode previews” counts as confirmation.
 2. If memory or the active chat shows a likely preference that has never been confirmed as a default, name that host and ask whether the user wants to use it for this preview. If they accept, use that host. If they decline, ask which host they want and recommend Cloudflare Quick Tunnel for a temporary preview. If they declined Cloudflare, recommend a different host that supports the requested preview.
 3. If memory and the current chat give no indication of a preferred host, ask which host the user wants and recommend Cloudflare Quick Tunnel for a temporary preview.
 
@@ -32,4 +32,4 @@ When the user asks to remember a default, save it through the available preferen
 
 Prefer native chat delivery or an existing private route for private work. An ordinary request to host a demo permits a temporary preview of that demo. If a public file link or exposure of private app data would widen the audience, identify exactly what anyone with the link could access and get agreement, unless already authorized. Keep existing authentication and the requested target intact.
 
-Open the final HTTPS route and check the actual content at phone width. For files, check the original download and relevant media controls. For apps, check identifying content and an interaction, including any API the phone needs. Report the link, what it opens, and any expiry or dependency on the host staying awake. If verification stops at a login screen or the public link fails, say exactly what was checked and deliver any available inline content.
+Open the final HTTPS route and check the actual content at the target device’s width. Use a mobile viewport when the device is a phone or unknown. For files, check the original download and relevant media controls. For apps, check identifying content and an interaction, including the APIs it uses. Report the link, what it opens, and any expiry or dependency on the host staying awake. If verification stops at a login screen or the public link fails, say exactly what was checked and deliver any available inline content.
