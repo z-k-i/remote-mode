@@ -1,6 +1,6 @@
 # Open a file or app from a phone
 
-Use a native output or an existing authorized share first. This helper supplies a temporary HTTPS alternative using Node 20+ and a local cloudflared executable. Resolve `scripts/preview.mjs` relative to the installed skill. Run the helper yourself. The phone user only needs to tap the result.
+Use a native output or an existing authorized share first when it meets the request. If you need a new web link, follow the [hosting choice in the skill](../SKILL.md#choose-a-web-host). This helper creates a temporary Cloudflare Quick Tunnel with Node 20+ and a local cloudflared executable. Resolve `scripts/preview.mjs` relative to the installed skill. Run the helper yourself. The phone user only needs to tap the result.
 
 ## Selected files
 

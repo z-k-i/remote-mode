@@ -8,10 +8,10 @@ import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
-const cli = fileURLToPath(new URL('../phone-mode/scripts/preview.mjs', import.meta.url));
+const cli = fileURLToPath(new URL('../remote-mode/scripts/preview.mjs', import.meta.url));
 
-test('phone gallery opens only the selected files, plays ranges and serves original downloads', { timeout: 12000 }, async (t) => {
-  const dir = await mkdtemp(join(tmpdir(), 'phone-mode-test-'));
+test('remote gallery opens only the selected files, plays ranges and serves original downloads', { timeout: 12000 }, async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), 'remote-mode-test-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const samples = {
     'poster.png': 'image fixture', 'reel.mp4': '0123456789', 'plan.pdf': 'pdf fixture',

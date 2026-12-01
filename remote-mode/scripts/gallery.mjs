@@ -94,7 +94,7 @@ function serveFile(req, res, file, download) {
 
 export async function startGallery(paths) {
   if (!paths.length) throw Error('Select at least one file.');
-  const temp = await mkdtemp(join(tmpdir(), 'phone-gallery-'));
+  const temp = await mkdtemp(join(tmpdir(), 'remote-gallery-'));
   const cleanup = () => rm(temp, { recursive: true, force: true, maxRetries: 3 });
   let server;
   try {
