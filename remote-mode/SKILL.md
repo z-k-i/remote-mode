@@ -18,13 +18,13 @@ Activate on a positive Remote mode hook signal, an explicit request, or the user
 
 ## Choose a web host
 
-Use these steps when delivery requires creating a new off-network web link.
+Use these steps when an authorized share needs a new off-network web link.
 
-1. Follow any hosting choice the user made for this request. Otherwise, check available user memory, the active chat, and the optional `hosting-default.md` beside this skill. Use a confirmed standing default immediately, without asking. A standing instruction such as “always use Cloudflare for Remote mode previews” counts as confirmation.
-2. If memory or the active chat shows a likely preference that has never been confirmed as a default, name that host and ask whether the user wants to use it for this preview. If they accept, use that host. If they decline, ask which host they want and recommend Cloudflare Quick Tunnel for a temporary preview. If they declined Cloudflare, recommend a different host that supports the requested preview.
-3. If memory and the current chat give no indication of a preferred host, ask which host the user wants and recommend Cloudflare Quick Tunnel for a temporary preview.
+1. Follow the hosting choice the user made for this request.
+2. For a static website, use the agent's native hosting when it supports the build and the intended audience. In Codex, use the Sites plugin. In other coding agents, look for an enabled publishing tool that accepts the existing site or its build output and returns a shareable HTTPS URL. Follow the tool's publishing workflow without asking the user to choose a provider. A static site can be plain HTML, CSS and JavaScript or a framework's static export. Browser interactions and calls to already hosted APIs can work if the required routes, assets and API calls work from the deployed URL. Use the requested build and its deployable files. Apply this step before a saved tunnel default.
+3. Use the fallback below for a static site if native hosting is unavailable or cannot deliver the required access, routes or lifetime. Also use it for a live preview that must reach the host's running server, local data or other local runtime. Keep the live preview tied to the requested checkout and backend.
 
-For steps 2 and 3, create the link once the user confirms a host or delegates the choice. If they delegate, use the proposed host. Offer to save the choice as their default.
+For the fallback, check available user memory, the active chat, and the optional `hosting-default.md` beside this skill. Apply a confirmed default that fits the request without asking. If you find only an unconfirmed preference, ask whether to use it. Otherwise, or if the user declines it, ask which host they want and recommend a suitable option. Cloudflare Quick Tunnel is an option for temporary previews. If the user already declined Cloudflare, recommend a different suitable host. Use the confirmed or delegated choice and offer to save it as the fallback default.
 
 When the user asks to remember a default, save it through the available preference mechanism. A personal installation can store the provider name in `hosting-default.md` beside `SKILL.md`. Use the [Cloudflare preview instructions](references/preview.md) when Cloudflare Quick Tunnel is selected.
 

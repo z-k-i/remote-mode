@@ -1,6 +1,6 @@
 # Share files and apps in Remote mode
 
-Use a native output or an existing authorized share first when it meets the request. If you need a new web link, follow the [hosting choice in the skill](../SKILL.md#choose-a-web-host). This helper creates a temporary Cloudflare Quick Tunnel with Node 20+ and a local cloudflared executable. Resolve `scripts/preview.mjs` relative to the installed skill. Run the helper and send the user the verified link.
+Use a native output or an existing authorized share first when it meets the request. Follow the [hosting choice in the skill](../SKILL.md#choose-a-web-host) for a new link, including native hosting for compatible static websites. When Cloudflare Quick Tunnel is selected, use this helper with Node 20+ and a local cloudflared executable. Resolve `scripts/preview.mjs` relative to the installed skill. Run the helper and send the user the verified link.
 
 ## Selected files
 
